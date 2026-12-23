@@ -20,7 +20,7 @@ Type `/db track herbs` to show herbs on your map.
 ## Good to know
 
 - The herb locations come from in-game gathering. More spots exist.
-- Respawn times for these herbs show as unknown.
+- These herbs respawn after 45 minutes.
 
 ## Credits
 
