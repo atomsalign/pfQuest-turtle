@@ -10,7 +10,7 @@ This fork adds 77 herb locations in Moonwhisper Coast:
 - Mountain Silversage: 16
 - Gromsblood: 3
 
-Type `/db herbs` to show herbs on your map.
+Type `/db track herbs` to show herbs on your map.
 
 ## Requires
 
