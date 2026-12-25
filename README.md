@@ -1,8 +1,10 @@
 # pfQuest-turtle
 
-A database extension for [pfQuest](https://github.com/The-Kludge-Bureau/pfQuest) on the 1.12.1 client. It adds quests, items, units and objects from custom content.
+pfQuest-turtle adds quests, items, units and objects from custom content to pfQuest. Built for the 1.12.1 client.
 
-This fork adds 77 herb locations in Moonwhisper Coast:
+## Changes in this fork
+
+Adds 77 herb locations in Moonwhisper Coast:
 
 - Purple Lotus: 25
 - Dreamfoil: 17
@@ -10,12 +12,16 @@ This fork adds 77 herb locations in Moonwhisper Coast:
 - Mountain Silversage: 16
 - Gromsblood: 3
 
-Type `/db track herbs` to show herbs on your map.
-
 ## Requires
 
 - [pfQuest](https://github.com/The-Kludge-Bureau/pfQuest)
 - An English (enUS) game client
+
+## Commands
+
+| Command | What it does |
+|---|---|
+| `/db track herbs` | Show herbs on your map |
 
 ## Good to know
 
